@@ -8,4 +8,4 @@ const customerSchema = new mongoose.Schema({
 const Customer = mongoose.model('Customer', customerSchema)
 
 
-module.Exports = Customer
+module.exports = Customer
